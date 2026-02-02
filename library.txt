@@ -1,2 +1,2 @@
-Book ID: 101 | Name: Data Structures | Status: Available
+Book ID: 101 | Name: Data Structures | Status: Issued | Issued To: StudentA
 Book ID: 102 | Name: Operating Systems | Status: Available
